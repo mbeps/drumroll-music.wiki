@@ -28,7 +28,7 @@ cd drumroll-music
 2. Use NPM to install the project dependencies:
 
 ```sh
-npm install
+yarn install
 ```
 
 ## Step 3: **Set up environment variables**
@@ -81,7 +81,7 @@ To do this, navigate to the 'SQL' section in your Supabase dashboard. Copy each 
 1. With your environment variables set up, you can now run the application. In the root directory of your project, use the following command:
 
 ```sh
-npm run dev
+yarn dev
 ```
 
 2. The application should now be running at `http://localhost:3000`.
